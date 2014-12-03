@@ -1,4 +1,4 @@
 * Usage
 * API Documentation
-    * [Chinese Version](#9)
+    * [Chinese Version](issues/9)
     * English Version (Coming soon...)
