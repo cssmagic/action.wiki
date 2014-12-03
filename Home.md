@@ -1,1 +1,4 @@
-Welcome to the action.js wiki!
+* Usage
+* API Documentation
+    * [Chinese Version](#9)
+    * English Version (Coming soon...)
