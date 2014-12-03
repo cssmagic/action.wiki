@@ -1,4 +1,2 @@
-* Usage
-* API Documentation
-    * [Chinese Version](https://github.com/cssmagic/action.js/issues/9)
-    * English Version (Coming soon...)
+* [Summary (English Version)](https://github.com/cssmagic/action.js/issues/10)
+* [API Documentation (Chinese Version)](https://github.com/cssmagic/action.js/issues/9)
