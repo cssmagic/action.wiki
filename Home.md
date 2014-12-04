@@ -1,6 +1,6 @@
-* [Summary](https://github.com/cssmagic/action.js/issues/10)
+* [Summary](https://github.com/cssmagic/action.js/issues/10) (En)
 
-* [API Documentation](https://github.com/cssmagic/action.js/issues/9)
+* [API Documentation](https://github.com/cssmagic/action.js/issues/9) (Zh)
     * [`aciton.add()`](https://github.com/cssmagic/action.js/issues/9#user-content-add)
     * [`aciton.trigger()`](https://github.com/cssmagic/action.js/issues/9#user-content-trigger)
 
