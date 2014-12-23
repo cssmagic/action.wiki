@@ -3,7 +3,7 @@
     * [En](https://github.com/cssmagic/action.js/issues/10)
 
 * [API Documentation](https://github.com/cssmagic/action.js/issues/9) (Zh)
-    * DOM API
+    * HTML API
     * JavaScript API
         * `action.add()`
         * `action.trigger()`
