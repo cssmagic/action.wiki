@@ -13,3 +13,4 @@
 
 * FAQ (Zh)
     * [动作函数的执行上下文（`this` 指向）是如何处理的？](https://github.com/cssmagic/action.js/issues/19)
+    * [所有点击都要冒泡到 body 元素再处理，性能如何？](https://github.com/cssmagic/action.js/issues/21)
