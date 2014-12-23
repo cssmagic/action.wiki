@@ -10,3 +10,6 @@
 
 * Presentation
     * [My Story about Click-Event-Binding](https://github.com/cssmagic/action.js/issues/11) (En)
+
+* FAQ (Zh)
+    * [动作函数的执行上下文（`this` 指向）需要自己处理吗？](https://github.com/cssmagic/action.js/issues/19)
