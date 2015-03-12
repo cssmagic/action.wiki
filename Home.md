@@ -9,7 +9,8 @@
         * `action.trigger()`
 
 * Presentation
-    * [My Story about Click-Event-Binding](https://github.com/cssmagic/action/issues/11) (En)
+    * [[Slides] My Story about Click-Event-Binding](https://github.com/cssmagic/action/issues/11) (En)
+    * [[Blog] 前端进阶之路：点击事件绑定](https://github.com/cssmagic/blog/issues/48) (Zh)
 
 * FAQ (Zh)
     * [动作函数的执行上下文（`this` 指向）是如何处理的？](https://github.com/cssmagic/action/issues/19)
