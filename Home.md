@@ -5,7 +5,8 @@
 * [API Documentation](https://github.com/cssmagic/action/issues/9) (Zh)
     * HTML API
     * JavaScript API
-        * `action.add()`
+        * ~~`action.add()`~~
+        * `action.define()`
         * `action.trigger()`
 
 * Presentation
